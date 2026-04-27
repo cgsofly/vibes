@@ -1,36 +1,33 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Vibes Demo (Next.js)
 
-## Getting Started
+Modernized Vibes demo with a mobile-first map UI.
 
-First, run the development server:
+## Included Features
+
+- Map-centric vibe creation by tapping anywhere on the map
+- Ephemeral vibes that expire after 12 hours
+- Expired vibes can be converted to memories
+- Attendee participation (`I'm Going`)
+- Media contributions on memories
+- Heatmap overlay for active vibe density (always on)
+- Avatar + name shown for each vibe
+
+## Run Locally
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Main Files
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `src/app/page.tsx` - app entry page
+- `src/components/vibes-map.tsx` - map, vibe, memory, and heatmap behavior
+- `src/app/globals.css` - mobile-first app styling
 
-## Learn More
+## Notes
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Current demo persistence uses browser local storage.
+- For production backend wiring, use the existing schema from `../vibes-demo/supabase-schema.sql`.
